@@ -12,4 +12,14 @@ public class HomeController {
         model.addAttribute("message", "Internship Tracking System");
         return "index";
     }
+
+    @GetMapping("/login")
+    public String login() {
+        return "login";
+    }
+
+    @GetMapping("/dashboard")
+    public String dashboard() {
+        return "dashboard";
+    }
 }
